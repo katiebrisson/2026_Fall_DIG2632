@@ -1,0 +1,5 @@
+[NAME=Player] Hi!
+[NAME=NPC] This is a test chat.
+[NAME=Player] Wow so cool!
+[NAME=NPC] Goodbye.
+[NAME=Player] Goodbye.
