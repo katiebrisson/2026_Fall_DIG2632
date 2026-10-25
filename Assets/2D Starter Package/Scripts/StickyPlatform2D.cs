@@ -2,37 +2,50 @@
 // University of Florida's Digital Worlds Institute
 // Written by Logan Kemper
 
+using System.Collections.Generic;
 using UnityEngine;
 
 namespace DigitalWorlds.StarterPackage2D
 {
     /// <summary>
     /// Add to a moving platform to make GameObjects stick to its surface.
+    /// Supports multiple objects sticking at the same time (e.g. player and enemy together).
     /// </summary>
     public class StickyPlatform2D : MonoBehaviour
     {
-        private Transform target = null;
-        private Vector3 offset;
+        // Track every object currently on the platform, each with its own offset
+        private readonly Dictionary<Transform, Vector3> targets = new();
 
         private void OnTriggerStay2D(Collider2D collision)
         {
-            target = collision.gameObject.transform;
-            offset = target.position - transform.position;
+            Transform t = collision.gameObject.transform;
+
+            // Store or refresh this object's offset from the platform
+            targets[t] = t.position - transform.position;
         }
 
         private void OnTriggerExit2D(Collider2D collision)
         {
-            target = null;
+            Transform t = collision.gameObject.transform;
+
+            // Remove this object when it leaves the platform
+            if (targets.ContainsKey(t))
+            {
+                targets.Remove(t);
+            }
         }
 
         // LateUpdate() is called after Update()
-        // This is done so that the platform moves the target after any other action is taken by the target
+        // This is done so that the platform moves the targets after any other action is taken by them
         private void LateUpdate()
         {
-            if (target != null)
+            // Move every object currently on the platform
+            foreach (KeyValuePair<Transform, Vector3> pair in targets)
             {
-                // Move the target with this GameObject
-                target.position = transform.position + offset;
+                if (pair.Key != null)
+                {
+                    pair.Key.position = transform.position + pair.Value;
+                }
             }
         }
     }
