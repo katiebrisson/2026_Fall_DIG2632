@@ -268,6 +268,10 @@ namespace DigitalWorlds.StarterPackage2D
             // Move the player to the respawn point
             transform.position = respawnPoint.position;
 
+            // Detach from any moving platform so the player is not dragged back onto the
+            // platform it died on. OnTriggerExit2D does not reliably fire on an instant move.
+            StickyPlatform2D.ReleaseFromAll(transform);
+
             // Restore the player's health to the maximum
             int previousHealth = currentHealth;
             currentHealth = maxHealth;

@@ -45,6 +45,9 @@ TagManager:
   - name: BG
     uniqueID: 3314266657
     locked: 0
+  - name: BG2
+    uniqueID: 2156873039
+    locked: 0
   - name: Deco
     uniqueID: 2832865563
     locked: 0

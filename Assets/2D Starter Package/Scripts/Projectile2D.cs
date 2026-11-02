@@ -99,19 +99,33 @@ namespace DigitalWorlds.StarterPackage2D
                 return;
             }
 
-            // Destroy the projectile unless it hits the origin and should ignore it
-            if (!(dontCollideWithOrigin && collision.gameObject == launcherOrigin))
-            {
-                Destroy(gameObject);
-            }
+            HandleHit(collision.gameObject);
         }
 
         private void OnCollisionEnter2D(Collision2D collision)
         {
-            if (!(dontCollideWithOrigin && collision.gameObject == launcherOrigin))
+            HandleHit(collision.gameObject);
+        }
+
+        // Shared destroy logic for both trigger and non-trigger collisions
+        private void HandleHit(GameObject other)
+        {
+            // Ignore the object this projectile came from, if configured to do so
+            if (dontCollideWithOrigin && other == launcherOrigin)
             {
-                Destroy(gameObject);
+                return;
             }
+
+            // When two projectiles meet head-on, both should be destroyed. Unity does not call
+            // the two collision callbacks at the exact same instant, so the projectile that is
+            // notified first would destroy only itself and the other would survive. Destroying
+            // the other projectile here as well guarantees both disappear no matter the order.
+            if (other.TryGetComponent(out Projectile2D otherProjectile))
+            {
+                Destroy(otherProjectile.gameObject);
+            }
+
+            Destroy(gameObject);
         }
 
         private void OnValidate()

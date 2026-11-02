@@ -373,6 +373,33 @@ MonoBehaviour:
             m_StringArgument: Death
             m_BoolArgument: 0
           m_CallState: 2
+    onEnemyStartDying:
+      m_PersistentCalls:
+        m_Calls:
+        - m_Target: {fileID: 5819572428764331299}
+          m_TargetAssemblyTypeName: DigitalWorlds.StarterPackage2D.PatrolChase2D, Assembly-CSharp
+          m_MethodName: set_enabled
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
+        - m_Target: {fileID: 960397435961842885}
+          m_TargetAssemblyTypeName: DigitalWorlds.StarterPackage2D.Damager, Assembly-CSharp
+          m_MethodName: set_enabled
+          m_Mode: 6
+          m_Arguments:
+            m_ObjectArgument: {fileID: 0}
+            m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+            m_IntArgument: 0
+            m_FloatArgument: 0
+            m_StringArgument: 
+            m_BoolArgument: 0
+          m_CallState: 2
 --- !u!114 &960397435961842885
 MonoBehaviour:
   m_ObjectHideFlags: 0

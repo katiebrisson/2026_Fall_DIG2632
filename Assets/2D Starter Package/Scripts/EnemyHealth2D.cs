@@ -29,6 +29,10 @@ namespace DigitalWorlds.StarterPackage2D
         {
             [Space(20)]
             public UnityEvent onEnemyDamaged, onEnemyDeath;
+
+            [Space(20)]
+            [Tooltip("Invoked the instant the enemy's health reaches 0, before any death delay. Use this to immediately stop chasing, disable the body's Damager, etc.")]
+            public UnityEvent onEnemyStartDying;
         }
 
         [Tooltip("The enemy's maximum allowed health points.")]
@@ -176,6 +180,11 @@ namespace DigitalWorlds.StarterPackage2D
                 }
 
                 isDying = true; // Set isDying to true so the enemy can't die twice
+
+                // Invoke immediately when health hits 0, before any death delay.
+                // Use this to stop chasing and disable the body's Damager right away,
+                // so the enemy can't keep harming the player during its death animation.
+                events.onEnemyStartDying.Invoke();
 
                 if (delayBeforeDying == 0f)
                 {

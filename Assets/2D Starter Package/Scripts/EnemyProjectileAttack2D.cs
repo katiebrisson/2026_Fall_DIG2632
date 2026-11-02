@@ -121,16 +121,20 @@ namespace DigitalWorlds.StarterPackage2D
                 return;
             }
 
-            // Choose where to launch the projectile from
-            Vector3 spawnPosition = launchTransform != null ? launchTransform.position : transform.position;
-
-            // Find the normalized direction of the target
-            Vector2 direction = (playerTransform.position - spawnPosition).normalized;
-
+            // Flip to face the player FIRST, so the launch point (which is usually a child of
+            // this enemy) is already on the correct side before we read its position.
+            // Reading the spawn position before flipping made the very first shot spawn behind
+            // the enemy and clip into its body.
             if (flipToFacePlayer)
             {
                 FlipToFacePlayer();
             }
+
+            // Choose where to launch the projectile from (now that any flip has happened)
+            Vector3 spawnPosition = launchTransform != null ? launchTransform.position : transform.position;
+
+            // Find the normalized direction of the target
+            Vector2 direction = (playerTransform.position - spawnPosition).normalized;
 
             // Projectile direction clamp modes
             switch (projectileDirection)
