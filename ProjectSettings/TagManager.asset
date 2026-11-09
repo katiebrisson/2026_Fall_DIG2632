@@ -45,11 +45,23 @@ TagManager:
   - name: BG
     uniqueID: 3314266657
     locked: 0
+  - name: Stars
+    uniqueID: 3717896159
+    locked: 0
+  - name: Moon
+    uniqueID: 726606227
+    locked: 0
   - name: BG2
     uniqueID: 2156873039
     locked: 0
   - name: Deco
     uniqueID: 2832865563
+    locked: 0
+  - name: Items
+    uniqueID: 99980155
+    locked: 0
+  - name: Particles
+    uniqueID: 1301115837
     locked: 0
   - name: Player+Enemy
     uniqueID: 4196252619
