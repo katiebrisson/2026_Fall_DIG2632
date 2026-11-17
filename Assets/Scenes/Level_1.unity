@@ -2602,7 +2602,7 @@ MonoBehaviour:
   m_Intensity: 0.42
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 21b28bc54f458f80bd738d4d93214f2bdf979add7b93f505i
+  m_ApplyToSortingLayers: 21b28bc54f458f80i
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -7188,7 +7188,7 @@ MonoBehaviour:
   m_Intensity: 0.64
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: cbbb1dfabd738d4d93214f2bdf979add7b93f505i
+  m_ApplyToSortingLayers: cbbb1dfai
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -8177,6 +8177,7 @@ GameObject:
   - component: {fileID: 1297922189}
   - component: {fileID: 1297922188}
   - component: {fileID: 1297922187}
+  - component: {fileID: 1297922191}
   m_Layer: 5
   m_Name: Main Canvas
   m_TagString: Untagged
@@ -8275,6 +8276,62 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
+--- !u!114 &1297922191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1297922186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1f535c0b397d75b489e86925235d0438, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DigitalWorlds.StarterPackage2D.ApplicationController
+  quitGameOnEscape: 1
+  quitAction:
+    m_Name: Quit
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: c924c73c-87bc-489f-8a24-7b81543e4d01
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 79248b2c-c16c-4100-b4cb-2f53c2ddd9f1
+      m_Path: <Keyboard>/escape
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Quit
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
+  pauseAction:
+    m_Name: Pause
+    m_Type: 1
+    m_ExpectedControlType: 
+    m_Id: 405a1c2c-d6d1-4e3e-af3a-2097d7c5be38
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: 510958ad-684b-43fb-aab6-8139607af10a
+      m_Path: <Keyboard>/p
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Pause
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
+  events:
+    onPaused:
+      m_PersistentCalls:
+        m_Calls: []
+    onUnpaused:
+      m_PersistentCalls:
+        m_Calls: []
 --- !u!1 &1355334787
 GameObject:
   m_ObjectHideFlags: 0
@@ -20095,7 +20152,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: -9, y: -53.99994}
+  m_AnchoredPosition: {x: -9, y: -53.99997}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7134189029282259776
