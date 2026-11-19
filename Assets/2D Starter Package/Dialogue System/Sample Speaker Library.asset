@@ -73,3 +73,13 @@ MonoBehaviour:
       textColor: {r: 1, g: 1, b: 1, a: 1}
       chatterClips: []
       chatterInterval: 0.05
+  - ID: Angel
+    displayName: Angel Statue
+    defaultSprite: {fileID: -5622692470267379299, guid: d5d92efa68244764391492aecfa75936, type: 3}
+    advancedOptions:
+      extraSprites: []
+      useCustomColors: 1
+      nameColor: {r: 0.191552, g: 0.5, b: 0.1768868, a: 1}
+      textColor: {r: 1, g: 1, b: 1, a: 1}
+      chatterClips: []
+      chatterInterval: 0.05
