@@ -1,0 +1,16 @@
+[NAME=Raccoon] Hello!
+[NAME=Player] Hi! Do you know why and how I ended up here?
+[NAME=Raccoon] Oh, yes! You've been knocked out cold for awhile now...
+[NAME=Player] Knocked out!? Oh no..
+[NAME=Raccoon] Hmm.. before you were rambling on about finding clues for something..
+[NAME=Player] Clues?
+[NAME=Raccoon] Yes. Clues.. You were pretty determined about it too.
+[NAME=Player] Seems like it was important.
+[NAME=Raccoon] Maybe you should try to continue searching the forest.
+[NAME=Raccoon] Venturing into the forest could help you regain your memories...
+[NAME=Player] And maybe I can also find what I originally came here for!
+[NAME=Raccoon] Yes exactly. 
+[NAME=Raccoon] Though fair warning.. this forest is filled with tricks and obstacles.
+[NAME=Player] Tricks? Obstacles?
+[NAME=Raccoon] You'll see.. fair travels!
+[NAME=Player] Uh.. thanks!!

@@ -1,0 +1,2 @@
+[NAME=Clue] This is clue 1
+[NAME=Player] Woahhh

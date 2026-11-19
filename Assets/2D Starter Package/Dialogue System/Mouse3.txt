@@ -1,0 +1,2 @@
+[NAME=Mouse] Why hello there..
+[NAME=Player] Hi!

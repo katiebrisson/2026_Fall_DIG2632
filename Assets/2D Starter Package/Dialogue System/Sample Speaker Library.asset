@@ -33,3 +33,43 @@ MonoBehaviour:
       textColor: {r: 1, g: 1, b: 1, a: 1}
       chatterClips: []
       chatterInterval: 0.05
+  - ID: Raccoon
+    displayName: Raccoon
+    defaultSprite: {fileID: 1064988734043881895, guid: 503892b819d96684e904b9c99e123fb0, type: 3}
+    advancedOptions:
+      extraSprites: []
+      useCustomColors: 0
+      nameColor: {r: 0, g: 0, b: 0, a: 1}
+      textColor: {r: 1, g: 1, b: 1, a: 1}
+      chatterClips: []
+      chatterInterval: 0.05
+  - ID: Fox
+    displayName: Fox
+    defaultSprite: {fileID: -4702544020559098553, guid: 0ee75fcde0e3d4f459950780a50a9798, type: 3}
+    advancedOptions:
+      extraSprites: []
+      useCustomColors: 0
+      nameColor: {r: 0, g: 0, b: 0, a: 1}
+      textColor: {r: 1, g: 1, b: 1, a: 1}
+      chatterClips: []
+      chatterInterval: 0.05
+  - ID: Mouse
+    displayName: Mouse
+    defaultSprite: {fileID: 4454631428275665778, guid: 9dabf67f48f319c41934550bdd950426, type: 3}
+    advancedOptions:
+      extraSprites: []
+      useCustomColors: 0
+      nameColor: {r: 0, g: 0, b: 0, a: 1}
+      textColor: {r: 1, g: 1, b: 1, a: 1}
+      chatterClips: []
+      chatterInterval: 0.05
+  - ID: Clue
+    displayName: Clue
+    defaultSprite: {fileID: 3843231544584785974, guid: 9d0b333693e67fe49bb014a0df5755c6, type: 3}
+    advancedOptions:
+      extraSprites: []
+      useCustomColors: 1
+      nameColor: {r: 0.9150943, g: 0.76945466, b: 0.16834284, a: 1}
+      textColor: {r: 1, g: 1, b: 1, a: 1}
+      chatterClips: []
+      chatterInterval: 0.05
