@@ -1,0 +1,1445 @@
+fileFormatVersion: 2
+guid: 1ed7b18c5fcd7fb418a76c868fdf3785
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3535494374418378661
+    second: The Fairy Escape Pixel Banner_0
+  - first:
+      213: -6113698998740097413
+    second: The Fairy Escape Pixel Banner_1
+  - first:
+      213: -3196436454565645348
+    second: The Fairy Escape Pixel Banner_2
+  - first:
+      213: -6895779826972299822
+    second: The Fairy Escape Pixel Banner_3
+  - first:
+      213: 3711160371938394599
+    second: The Fairy Escape Pixel Banner_4
+  - first:
+      213: -544761595459974942
+    second: The Fairy Escape Pixel Banner_5
+  - first:
+      213: -7422036625627715538
+    second: The Fairy Escape Pixel Banner_6
+  - first:
+      213: -325031493777983112
+    second: The Fairy Escape Pixel Banner_7
+  - first:
+      213: -5594179206478825811
+    second: The Fairy Escape Pixel Banner_8
+  - first:
+      213: 3120271663501193241
+    second: The Fairy Escape Pixel Banner_9
+  - first:
+      213: 7378626507539576434
+    second: The Fairy Escape Pixel Banner_10
+  - first:
+      213: -8026282565503053636
+    second: The Fairy Escape Pixel Banner_11
+  - first:
+      213: 2720303806349600358
+    second: The Fairy Escape Pixel Banner_12
+  - first:
+      213: 1806201580179961361
+    second: The Fairy Escape Pixel Banner_13
+  - first:
+      213: -4205446413682201958
+    second: The Fairy Escape Pixel Banner_14
+  - first:
+      213: -3742716048847479870
+    second: The Fairy Escape Pixel Banner_15
+  - first:
+      213: -3836375795565742211
+    second: The Fairy Escape Pixel Banner_16
+  - first:
+      213: -6791367167184161679
+    second: The Fairy Escape Pixel Banner_17
+  - first:
+      213: -8544920491999990011
+    second: The Fairy Escape Pixel Banner_18
+  - first:
+      213: -7766201072315751856
+    second: The Fairy Escape Pixel Banner_19
+  - first:
+      213: -6567605352171231758
+    second: The Fairy Escape Pixel Banner_20
+  - first:
+      213: 2208990326505207420
+    second: The Fairy Escape Pixel Banner_21
+  - first:
+      213: -5807740155987196075
+    second: The Fairy Escape Pixel Banner_22
+  - first:
+      213: -8427369057127911775
+    second: The Fairy Escape Pixel Banner_23
+  - first:
+      213: 3356333254840187191
+    second: The Fairy Escape Pixel Banner_24
+  - first:
+      213: -4019521206663394435
+    second: The Fairy Escape Pixel Banner_25
+  - first:
+      213: -7847163986320120382
+    second: The Fairy Escape Pixel Banner_26
+  - first:
+      213: 7737296913092457410
+    second: The Fairy Escape Pixel Banner_27
+  - first:
+      213: -8012357537995998440
+    second: The Fairy Escape Pixel Banner_28
+  - first:
+      213: 7856269433408639761
+    second: The Fairy Escape Pixel Banner_29
+  - first:
+      213: -6770795630356007715
+    second: The Fairy Escape Pixel Banner_30
+  - first:
+      213: 3210394787901698708
+    second: The Fairy Escape Pixel Banner_31
+  - first:
+      213: -5405509202436799259
+    second: The Fairy Escape Pixel Banner_32
+  - first:
+      213: -9175061290001848170
+    second: The Fairy Escape Pixel Banner_33
+  - first:
+      213: -7337383366591501696
+    second: The Fairy Escape Pixel Banner_34
+  - first:
+      213: -4024107368188938604
+    second: The Fairy Escape Pixel Banner_35
+  - first:
+      213: -3346525364084180191
+    second: The Fairy Escape Pixel Banner_36
+  - first:
+      213: -1926006513939231302
+    second: The Fairy Escape Pixel Banner_37
+  - first:
+      213: -2386713375157580953
+    second: The Fairy Escape Pixel Banner_38
+  - first:
+      213: 8010833302906516830
+    second: The Fairy Escape Pixel Banner_39
+  - first:
+      213: 4960809027651328156
+    second: The Fairy Escape Pixel Banner_40
+  - first:
+      213: 2033764724946541994
+    second: The Fairy Escape Pixel Banner_41
+  - first:
+      213: -7127049919305610485
+    second: The Fairy Escape Pixel Banner_42
+  - first:
+      213: -1301367931869531892
+    second: The Fairy Escape Pixel Banner_43
+  - first:
+      213: 7833360936173188022
+    second: The Fairy Escape Pixel Banner_44
+  - first:
+      213: -300972738160848174
+    second: The Fairy Escape Pixel Banner_45
+  - first:
+      213: 4134532816686916321
+    second: The Fairy Escape Pixel Banner_46
+  - first:
+      213: 5097926074143046959
+    second: The Fairy Escape Pixel Banner_47
+  - first:
+      213: 6272019442525729505
+    second: The Fairy Escape Pixel Banner_48
+  - first:
+      213: -3997734668907084822
+    second: The Fairy Escape Pixel Banner_49
+  - first:
+      213: -7767591272833203389
+    second: The Fairy Escape Pixel Banner_50
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 2162
+        height: 719
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af6994d669901130800000000000000
+      internalID: 3535494374418378661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_1
+      rect:
+        serializedVersion: 2
+        x: 481
+        y: 713
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b766f640727c72ba0800000000000000
+      internalID: -6113698998740097413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_2
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 713
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd37182eaf9f3a3d0800000000000000
+      internalID: -3196436454565645348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_3
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 717
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dde20468c44d40a0800000000000000
+      internalID: -6895779826972299822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_4
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 712
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e105e912b0b08330800000000000000
+      internalID: 3711160371938394599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_5
+      rect:
+        serializedVersion: 2
+        x: 1918
+        y: 695
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e84557173e9078f0800000000000000
+      internalID: -544761595459974942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_6
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 695
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28658b3301aff890800000000000000
+      internalID: -7422036625627715538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_7
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 699
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8797c8814914d7bf0800000000000000
+      internalID: -325031493777983112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_8
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 697
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6f3f3a6ab7d52b0800000000000000
+      internalID: -5594179206478825811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_9
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 681
+        width: 36
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910b4b9cb8e6d4b20800000000000000
+      internalID: 3120271663501193241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_10
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 693
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2767d2807b5266660800000000000000
+      internalID: 7378626507539576434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_11
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 693
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb09740288aec9090800000000000000
+      internalID: -8026282565503053636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_12
+      rect:
+        serializedVersion: 2
+        x: 1242
+        y: 698
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6666c9a26e570c520800000000000000
+      internalID: 2720303806349600358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_13
+      rect:
+        serializedVersion: 2
+        x: 1246
+        y: 701
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 116306b74cae01910800000000000000
+      internalID: 1806201580179961361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_14
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 683
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9a2886a4c043a5c0800000000000000
+      internalID: -4205446413682201958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_15
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 678
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbda4555933f0cc0800000000000000
+      internalID: -3742716048847479870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_16
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 666
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d77b5683a8472cac0800000000000000
+      internalID: -3836375795565742211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_17
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 658
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174bcbc2b8730c1a0800000000000000
+      internalID: -6791367167184161679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_18
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 685
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f6260e5185a6980800000000000000
+      internalID: -8544920491999990011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_19
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 679
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 052ac569549e83490800000000000000
+      internalID: -7766201072315751856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_20
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 663
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f521e69abd2bd4a0800000000000000
+      internalID: -6567605352171231758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_21
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 660
+        width: 11
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76fd9b8ff8e7ae10800000000000000
+      internalID: 2208990326505207420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_22
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 654
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5578c9e4913c66fa0800000000000000
+      internalID: -5807740155987196075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_23
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 670
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aea5ce1e78fb0b80800000000000000
+      internalID: -8427369057127911775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_24
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 672
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 739749a0057149e20800000000000000
+      internalID: 3356333254840187191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_25
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 674
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7bcda542cac738c0800000000000000
+      internalID: -4019521206663394435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_26
+      rect:
+        serializedVersion: 2
+        x: 2031
+        y: 672
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c5a6253ee5491390800000000000000
+      internalID: -7847163986320120382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_27
+      rect:
+        serializedVersion: 2
+        x: 2127
+        y: 666
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c33a9a6c86606b60800000000000000
+      internalID: 7737296913092457410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_28
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 71
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b335e35436ec090800000000000000
+      internalID: -8012357537995998440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_29
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 63
+        width: 7
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 113d416ec63170d60800000000000000
+      internalID: 7856269433408639761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_30
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 58
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd4fcd55f3d4902a0800000000000000
+      internalID: -6770795630356007715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_31
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 65
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49275a9dc0d9d8c20800000000000000
+      internalID: 3210394787901698708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_32
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 61
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e446ae1506cbf4b0800000000000000
+      internalID: -5405509202436799259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_33
+      rect:
+        serializedVersion: 2
+        x: 1459
+        y: 41
+        width: 53
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698a0094e52aba080800000000000000
+      internalID: -9175061290001848170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_34
+      rect:
+        serializedVersion: 2
+        x: 1515
+        y: 51
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a247504b06c2a90800000000000000
+      internalID: -7337383366591501696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_35
+      rect:
+        serializedVersion: 2
+        x: 1673
+        y: 69
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 496f0155baf7728c0800000000000000
+      internalID: -4024107368188938604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_36
+      rect:
+        serializedVersion: 2
+        x: 1846
+        y: 49
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b7de979e0ce81d0800000000000000
+      internalID: -3346525364084180191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_37
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 55
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd409da7437545e0800000000000000
+      internalID: -1926006513939231302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_38
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 49
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b0f05a4d0b0eed0800000000000000
+      internalID: -2386713375157580953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_39
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 55
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e55bc9e12723c2f60800000000000000
+      internalID: 8010833302906516830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_40
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9855b3f68558d440800000000000000
+      internalID: 4960809027651328156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_41
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 53
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad9823fd32693c10800000000000000
+      internalID: 2033764724946541994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_42
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 43
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0b005febd1a71d90800000000000000
+      internalID: -7127049919305610485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_43
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 34
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01f4dac2cc90fde0800000000000000
+      internalID: -1301367931869531892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_44
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 23
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3360eb440b5bc60800000000000000
+      internalID: 7833360936173188022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_45
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 29
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d298d6a3eab2dbf0800000000000000
+      internalID: -300972738160848174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_46
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 18
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2a1dae0bfc06930800000000000000
+      internalID: 4134532816686916321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_47
+      rect:
+        serializedVersion: 2
+        x: 1537
+        y: 14
+        width: 21
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2d7f7421c87fb640800000000000000
+      internalID: 5097926074143046959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_48
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 15
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2f610d370ba0750800000000000000
+      internalID: 6272019442525729505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_49
+      rect:
+        serializedVersion: 2
+        x: 2109
+        y: 0
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae38781ef713588c0800000000000000
+      internalID: -3997734668907084822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The Fairy Escape Pixel Banner_50
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 15
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3434a5e44e8f33490800000000000000
+      internalID: -7767591272833203389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      The Fairy Escape Pixel Banner_0: 3535494374418378661
+      The Fairy Escape Pixel Banner_1: -6113698998740097413
+      The Fairy Escape Pixel Banner_10: 7378626507539576434
+      The Fairy Escape Pixel Banner_11: -8026282565503053636
+      The Fairy Escape Pixel Banner_12: 2720303806349600358
+      The Fairy Escape Pixel Banner_13: 1806201580179961361
+      The Fairy Escape Pixel Banner_14: -4205446413682201958
+      The Fairy Escape Pixel Banner_15: -3742716048847479870
+      The Fairy Escape Pixel Banner_16: -3836375795565742211
+      The Fairy Escape Pixel Banner_17: -6791367167184161679
+      The Fairy Escape Pixel Banner_18: -8544920491999990011
+      The Fairy Escape Pixel Banner_19: -7766201072315751856
+      The Fairy Escape Pixel Banner_2: -3196436454565645348
+      The Fairy Escape Pixel Banner_20: -6567605352171231758
+      The Fairy Escape Pixel Banner_21: 2208990326505207420
+      The Fairy Escape Pixel Banner_22: -5807740155987196075
+      The Fairy Escape Pixel Banner_23: -8427369057127911775
+      The Fairy Escape Pixel Banner_24: 3356333254840187191
+      The Fairy Escape Pixel Banner_25: -4019521206663394435
+      The Fairy Escape Pixel Banner_26: -7847163986320120382
+      The Fairy Escape Pixel Banner_27: 7737296913092457410
+      The Fairy Escape Pixel Banner_28: -8012357537995998440
+      The Fairy Escape Pixel Banner_29: 7856269433408639761
+      The Fairy Escape Pixel Banner_3: -6895779826972299822
+      The Fairy Escape Pixel Banner_30: -6770795630356007715
+      The Fairy Escape Pixel Banner_31: 3210394787901698708
+      The Fairy Escape Pixel Banner_32: -5405509202436799259
+      The Fairy Escape Pixel Banner_33: -9175061290001848170
+      The Fairy Escape Pixel Banner_34: -7337383366591501696
+      The Fairy Escape Pixel Banner_35: -4024107368188938604
+      The Fairy Escape Pixel Banner_36: -3346525364084180191
+      The Fairy Escape Pixel Banner_37: -1926006513939231302
+      The Fairy Escape Pixel Banner_38: -2386713375157580953
+      The Fairy Escape Pixel Banner_39: 8010833302906516830
+      The Fairy Escape Pixel Banner_4: 3711160371938394599
+      The Fairy Escape Pixel Banner_40: 4960809027651328156
+      The Fairy Escape Pixel Banner_41: 2033764724946541994
+      The Fairy Escape Pixel Banner_42: -7127049919305610485
+      The Fairy Escape Pixel Banner_43: -1301367931869531892
+      The Fairy Escape Pixel Banner_44: 7833360936173188022
+      The Fairy Escape Pixel Banner_45: -300972738160848174
+      The Fairy Escape Pixel Banner_46: 4134532816686916321
+      The Fairy Escape Pixel Banner_47: 5097926074143046959
+      The Fairy Escape Pixel Banner_48: 6272019442525729505
+      The Fairy Escape Pixel Banner_49: -3997734668907084822
+      The Fairy Escape Pixel Banner_5: -544761595459974942
+      The Fairy Escape Pixel Banner_50: -7767591272833203389
+      The Fairy Escape Pixel Banner_6: -7422036625627715538
+      The Fairy Escape Pixel Banner_7: -325031493777983112
+      The Fairy Escape Pixel Banner_8: -5594179206478825811
+      The Fairy Escape Pixel Banner_9: 3120271663501193241
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -40,9 +40,9 @@ PlayerSettings:
     width: 1
     height: 1
   m_SplashScreenLogos:
-  - logo: {fileID: 2575316301427514310, guid: 0f6b1358ed10d1e438f13a7c99de0321, type: 3}
+  - logo: {fileID: 3535494374418378661, guid: 1ed7b18c5fcd7fb418a76c868fdf3785, type: 3}
     duration: 2
-  m_VirtualRealitySplashScreen: {fileID: 0}
+  m_VirtualRealitySplashScreen: {fileID: 2800000, guid: 82f77f9e71ee7ae43a86e8620655b65b, type: 3}
   defaultScreenWidth: 1920
   defaultScreenHeight: 1080
   defaultScreenWidthWeb: 960
