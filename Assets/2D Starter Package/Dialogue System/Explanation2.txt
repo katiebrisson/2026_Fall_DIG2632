@@ -1,0 +1,3 @@
+[NAME=E] Be careful with quicksand!
+[NAME=E] Quicksand is harmful to fairies...
+[NAME=E] One step on it could be fatal.

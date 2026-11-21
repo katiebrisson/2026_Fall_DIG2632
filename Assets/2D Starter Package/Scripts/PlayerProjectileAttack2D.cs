@@ -5,6 +5,7 @@
 using System.Collections;
 using UnityEngine;
 using UnityEngine.Events;
+using UnityEngine.EventSystems;
 using UnityEngine.InputSystem;
 
 namespace DigitalWorlds.StarterPackage2D
@@ -166,6 +167,12 @@ namespace DigitalWorlds.StarterPackage2D
         {
             if (attackAction.WasPressedThisFrame() && canShoot && !isOnCooldown && !isWaitingDelayedShot)
             {
+                // Don't shoot when clicking a UI button
+                if (EventSystem.current != null &&
+                    EventSystem.current.IsPointerOverGameObject())
+                {
+                    return;
+                }
                 // If ammo is required, make sure we have enough for this shot
                 if (requireAmmo && ammo < ammoCost)
                 {
@@ -209,11 +216,21 @@ namespace DigitalWorlds.StarterPackage2D
             }
 
             // Create a new projectile
-            Projectile2D newProjectile = Instantiate(projectile, launchTransform.position, Quaternion.identity);
+            float facing = player.transform.lossyScale.x < 0 ? -1f : 1f;
+
+            Vector3 spawnPosition = player.transform.position
+                + new Vector3(Mathf.Abs(launchTransform.localPosition.x) * facing,
+                              launchTransform.localPosition.y, 0f);
+
+            Projectile2D newProjectile = Instantiate(projectile, spawnPosition, Quaternion.identity);
 
             if (launchDirection == LaunchDirection.FacingDirection)
             {
-                newProjectile.Launch(launchTransform.right, velocity, player);
+                float facingDirection = player.transform.lossyScale.x < 0 ? -1f : 1f;
+
+                Vector2 direction = new Vector2(facingDirection, 0f);
+
+                newProjectile.Launch(direction, velocity, player);
             }
             else if (launchDirection == LaunchDirection.MousePosition)
             {

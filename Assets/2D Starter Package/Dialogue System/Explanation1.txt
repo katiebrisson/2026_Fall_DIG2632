@@ -1,0 +1,6 @@
+[NAME=E] To move your player use WASD or the Arrow keys.
+[NAME=E] To jump press down on the space bar.
+[NAME=E] To dash press down on the shift button.
+[NAME=E] To use your flower weapon use left mouse click.
+[NAME=E] To use your shooting pixie dust use right mouse click.
+[NAME=E] To review these controls click the info button on the top right of the screen!

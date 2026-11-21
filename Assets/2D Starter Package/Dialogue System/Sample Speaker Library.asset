@@ -30,7 +30,7 @@ MonoBehaviour:
       extraSprites: []
       useCustomColors: 0
       nameColor: {r: 0, g: 0, b: 0, a: 1}
-      textColor: {r: 1, g: 1, b: 1, a: 1}
+      textColor: {r: 0, g: 0, b: 0, a: 1}
       chatterClips: []
       chatterInterval: 0.05
   - ID: Raccoon
@@ -40,7 +40,7 @@ MonoBehaviour:
       extraSprites: []
       useCustomColors: 0
       nameColor: {r: 0, g: 0, b: 0, a: 1}
-      textColor: {r: 1, g: 1, b: 1, a: 1}
+      textColor: {r: 0, g: 0, b: 0, a: 1}
       chatterClips: []
       chatterInterval: 0.05
   - ID: Fox
@@ -50,7 +50,7 @@ MonoBehaviour:
       extraSprites: []
       useCustomColors: 0
       nameColor: {r: 0, g: 0, b: 0, a: 1}
-      textColor: {r: 1, g: 1, b: 1, a: 1}
+      textColor: {r: 0, g: 0, b: 0, a: 1}
       chatterClips: []
       chatterInterval: 0.05
   - ID: Mouse
@@ -60,7 +60,7 @@ MonoBehaviour:
       extraSprites: []
       useCustomColors: 0
       nameColor: {r: 0, g: 0, b: 0, a: 1}
-      textColor: {r: 1, g: 1, b: 1, a: 1}
+      textColor: {r: 0, g: 0, b: 0, a: 1}
       chatterClips: []
       chatterInterval: 0.05
   - ID: Clue
@@ -70,7 +70,7 @@ MonoBehaviour:
       extraSprites: []
       useCustomColors: 1
       nameColor: {r: 0.9150943, g: 0.76945466, b: 0.16834284, a: 1}
-      textColor: {r: 1, g: 1, b: 1, a: 1}
+      textColor: {r: 0.9058824, g: 0.7607844, b: 0.16862746, a: 1}
       chatterClips: []
       chatterInterval: 0.05
   - ID: Angel
@@ -80,6 +80,16 @@ MonoBehaviour:
       extraSprites: []
       useCustomColors: 1
       nameColor: {r: 0.191552, g: 0.5, b: 0.1768868, a: 1}
-      textColor: {r: 1, g: 1, b: 1, a: 1}
+      textColor: {r: 0, g: 0, b: 0, a: 1}
+      chatterClips: []
+      chatterInterval: 0.05
+  - ID: E
+    displayName: Info
+    defaultSprite: {fileID: -8693452427352452989, guid: 4f662610ff433c04a8e6ae01150840e6, type: 3}
+    advancedOptions:
+      extraSprites: []
+      useCustomColors: 1
+      nameColor: {r: 0.14901961, g: 0.17254902, b: 0.5058824, a: 1}
+      textColor: {r: 0.13725491, g: 0.16078432, b: 0.4666667, a: 1}
       chatterClips: []
       chatterInterval: 0.05
