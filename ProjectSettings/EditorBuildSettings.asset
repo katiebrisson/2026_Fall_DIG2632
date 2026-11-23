@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Credit_Page.unity
     guid: 83283963aa83b6e469a80d87e50f2321
+  - enabled: 1
+    path: Assets/Scenes/End_Page.unity
+    guid: 7dcee05062f058d4f87fa604ea556815
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
