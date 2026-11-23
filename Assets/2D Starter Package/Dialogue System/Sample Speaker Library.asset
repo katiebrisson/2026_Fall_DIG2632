@@ -20,7 +20,7 @@ MonoBehaviour:
       extraSprites: []
       useCustomColors: 1
       nameColor: {r: 0.3104921, g: 0.17501779, b: 0.6509434, a: 1}
-      textColor: {r: 1, g: 1, b: 1, a: 1}
+      textColor: {r: 0.30980393, g: 0.1764706, b: 0.6509804, a: 1}
       chatterClips: []
       chatterInterval: 0.05
   - ID: NPC

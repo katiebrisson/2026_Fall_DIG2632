@@ -1,2 +1,2 @@
-[NAME=Clue] This is clue one.
-[NAME=Player] Woahhh
+[NAME=Clue] Clue One - The First Light
+[NAME=Clue] It is said that the earliest fairies carried a light that did not belong to this world.
