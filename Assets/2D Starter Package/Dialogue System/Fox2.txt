@@ -1,2 +1,13 @@
 [NAME=Fox] Why hello there..
 [NAME=Player] Hi!
+[NAME=Fox] How did you just appear from no where?!
+[NAME=Player] Oh uh I teleported through that yellow cylinder over there.
+[NAME=Fox] Hmm...
+[NAME=Fox] I don't see no yellow cylinder..
+[NAME=Player] Huh? That's odd.
+[NAME=Fox] Must be some special fairy thing.
+[NAME=Fox] I've never heard of anyone teleporting through this forest.
+[NAME=Fox] I wonder if you can teleport back from where you came from...
+[NAME=Fox] That would definitely be useful for items you might've forgotten about back there.
+[NAME=Player] You have a point!
+[NAME=Fox] Well you best be going... so long!

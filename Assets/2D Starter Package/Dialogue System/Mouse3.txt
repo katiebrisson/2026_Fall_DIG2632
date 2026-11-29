@@ -1,2 +1,11 @@
-[NAME=Mouse] Why hello there..
-[NAME=Player] Hi!
+[NAME=Mouse] I saw everything that happened!
+[NAME=Player] Did you hear her talk too?
+[NAME=Mouse] Yes, she actually talked to me earlier.
+[NAME=Mouse] She told me to pass along some message to you.
+[NAME=Player] A message? But how did she know I was gonna show up here..?
+[NAME=Mouse] I don't know.. I'm sorry.
+[NAME=Mouse] All she told me is that all the answers are straight ahead and everything will be revealed to you.
+[NAME=Player] Okay I must be going then!
+[NAME=Mouse] WAITTTTT
+[NAME=Mouse] Before you go.. you're small now like me.
+[NAME=Mouse] Be careful as its easier to be blown away when you're tiny.

@@ -1,0 +1,2 @@
+[NAME=E] Fairies can't jump to get out of water.
+[NAME=E] In order to get out of the water press the spacebar or "E" to do a bit of teleportation magic.

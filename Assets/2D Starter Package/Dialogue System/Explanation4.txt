@@ -1,0 +1,2 @@
+[NAME=E] Whenever you see a floating apple try to walk by it!
+[NAME=E] Apples are checkpoints when traversing through the forest.

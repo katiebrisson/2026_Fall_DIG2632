@@ -1,0 +1,6 @@
+[NAME=Clue] The Fairy Truth
+[NAME=Clue] "Long ago, fairies were not creatures of the forest, but celestial beings with six magnificent wings.”
+[NAME=Clue] “Drawn to the beauty of Earth, they traded four of their wings for a life among its wonders.”
+[NAME=Clue] “Over time, their origins were forgotten, but their magic remained.”
+[NAME=Clue] The truth has been revealed.
+[NAME=Clue] "Fairies were once angels."

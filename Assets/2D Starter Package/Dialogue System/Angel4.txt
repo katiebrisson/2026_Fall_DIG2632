@@ -1,2 +1,7 @@
-[NAME=Angel] Now be small
-[NAME=Player] Woahhh
+[NAME=Player] Woah a statue of an angel!
+[NAME=Angel] Look beyond the forest, little fairy. Your story began somewhere far above.
+[NAME=Player] Oh gosh now I'm small!?
+[NAME=Player] And the statue talked?!
+[NAME=PLayer] Hello? Angel statue!!?
+[NAME=Angel] ...
+[NAME=Player] Huh? I guess she won't talk..
