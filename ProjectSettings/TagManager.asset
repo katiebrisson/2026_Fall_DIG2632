@@ -54,6 +54,12 @@ TagManager:
   - name: BG2
     uniqueID: 2156873039
     locked: 0
+  - name: Behind DECO
+    uniqueID: 1188180317
+    locked: 0
+  - name: Grass
+    uniqueID: 4178508833
+    locked: 0
   - name: Deco
     uniqueID: 2832865563
     locked: 0

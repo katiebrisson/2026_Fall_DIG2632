@@ -136,7 +136,6 @@ GameObject:
   - component: {fileID: 4475097958881283776}
   - component: {fileID: 4662510343842058471}
   - component: {fileID: 960397435961842885}
-  - component: {fileID: 5287399925848023700}
   - component: {fileID: 5819572428764331299}
   m_Layer: 0
   m_Name: Mushroom_Enemy
@@ -208,7 +207,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: -98714677
-  m_SortingLayer: 3
+  m_SortingLayer: 10
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -1113573718472821038, guid: 0cdd643169519c948bf1e8eaf4780b1d, type: 3}
@@ -416,30 +415,6 @@ MonoBehaviour:
   damage: 1
   instakill: 0
   healInstead: 0
---- !u!114 &5287399925848023700
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1415476658172201182}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 06d00bd5c11e206479f5f72f169e5518, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DigitalWorlds.StarterPackage2D.EnemyProjectileAttack2D
-  projectile: {fileID: 6555611282777917999, guid: b33a5adf32af65b44b57ce1874cbad1a, type: 3}
-  launchTransform: {fileID: 4523079549969940474}
-  playerTransform: {fileID: 0}
-  flipToFacePlayer: 1
-  fireRate: 2
-  fireRateVariation: 0
-  velocity: 7
-  maxDistanceFromPlayer: 10
-  projectileDirection: 0
-  onProjectileLaunched:
-    m_PersistentCalls:
-      m_Calls: []
 --- !u!114 &5819572428764331299
 MonoBehaviour:
   m_ObjectHideFlags: 0

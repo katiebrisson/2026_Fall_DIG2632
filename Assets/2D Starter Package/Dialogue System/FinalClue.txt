@@ -4,3 +4,6 @@
 [NAME=Clue] “Over time, their origins were forgotten, but their magic remained.”
 [NAME=Clue] The truth has been revealed.
 [NAME=Clue] "Fairies were once angels."
+[NAME=PLayer] Now that I've found the truth that I came to the forest for I should probably get some rest...
+[NAME=Player] How about that tent over there.
+[NAME=Player] I can rest now that the truth has been revealed to me.
